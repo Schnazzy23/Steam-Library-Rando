@@ -1,6 +1,6 @@
 # Steam Library Randomizer
 
-A desktop randomizer that gives you a fresh way to choose what to play from your Steam library. It is useful for discovering overlooked games, escaping decision paralysis, and creating 100% completion challenges.
+A web-based randomizer that gives you a fresh way to choose what to play from your Steam library. It is useful for discovering overlooked games, escaping decision paralysis, and creating 100% completion challenges.
 
 ## Features
 
@@ -12,9 +12,9 @@ A desktop randomizer that gives you a fresh way to choose what to play from your
 ## Getting started
 
 1. Clone or download this repository.
-2. Open the project in your preferred environment.
+2. Open `index.html` in a browser, or serve the project with a local static-file server.
 3. Configure access to your Steam library if required.
-4. Run the application and choose a random game.
+4. Use the website to choose a random game.
 
 > Steam account or API configuration requirements may vary depending on the implementation and Steam's current privacy/API settings.
 

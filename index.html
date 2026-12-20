@@ -1,13 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="static/css/style.css">
+    <title>Steam Library Randomizer</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="static/css/style.css">
+    <script src="static/js/main.js" defer></script>
 </head>
 <body>
-    <h1>Welcome to Steam Library Rando</h1>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Steam Library Randomizer home">
+            <span class="brand-mark" aria-hidden="true">S</span>
+            <span>Library Randomizer</span>
+        </a>
+        <nav aria-label="Primary navigation">
+            <a href="#randomizer">Randomizer</a>
+        </nav>
+    </header>
+
+    <main id="randomizer">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Your next play starts here</p>
+                <h1>Can't decide what to play?</h1>
+                <p class="hero-description">
+                    Let the randomizer choose a game from the featured library for you.
+                </p>
+            </div>
+
+            <div class="randomizer-card">
+                <div class="profile-field">
+                    <label for="steam-profile">Steam profile URL or SteamID</label>
+                    <input type="text" id="steam-profile" name="steam-profile" placeholder="https://steamcommunity.com/id/your-name">
+                </div>
+
+                <button id="randomize-button" type="button">Randomize my game</button>
+
+                <div class="result" aria-live="polite">
+                    <span class="result-label">Selected game</span>
+                    <p id="random-game">Your next game will appear here</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Steam Library Randomizer</p>
+    </footer>
 
 </body>
 </html>
